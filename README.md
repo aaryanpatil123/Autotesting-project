@@ -1,15 +1,17 @@
 # Autotesting-project
 1. Project Introduction:
+
 SauceDemo Automation Testing is a web application automation project developed using Java, Selenium WebDriver, TestNG and Maven.
 The main objective of this project is to automate the important functionalities of the SauceDemo e-commerce website and verify that the application works as expected.
 This project covers functional testing of different application modules, including Login, Home Page, Product, Cart, Checkout and Logout.
 The project follows a modular automation testing approach with reusable code, organized test classes and automated test execution using TestNG.
 
-2. Application Under Test:
+3. Application Under Test:
+
 Application Name: SauceDemo
 Website URL: https://www.saucedemo.com/
 
-3. Technology Stack:
+5. Technology Stack:
 Technology	                                    Purpose
 Java 17                  	              Programming language
 Selenium WebDriver 4.39.0                	Browser automation
@@ -19,7 +21,7 @@ Eclipse IDE                            	Development environment
 Google Chrome	                            Browser for testing
 GitHub                                 	Source code repository
 
-4. How to Run the Project:
+6. How to Run the Project:
 Prerequisites:
 Before running the project, make sure the following software is installed:
 - Java JDK 17
