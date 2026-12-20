@@ -6,12 +6,13 @@ The main objective of this project is to automate the important functionalities 
 This project covers functional testing of different application modules, including Login, Home Page, Product, Cart, Checkout and Logout.
 The project follows a modular automation testing approach with reusable code, organized test classes and automated test execution using TestNG.
 
-3. Application Under Test:
+2. Application Under Test:
 
 Application Name: SauceDemo
 Website URL: https://www.saucedemo.com/
 
-5. Technology Stack:
+3. Technology Stack:
+
 Technology	                                    Purpose
 Java 17                  	              Programming language
 Selenium WebDriver 4.39.0                	Browser automation
@@ -21,7 +22,8 @@ Eclipse IDE                            	Development environment
 Google Chrome	                            Browser for testing
 GitHub                                 	Source code repository
 
-6. How to Run the Project:
+4. How to Run the Project:
+   
 Prerequisites:
 Before running the project, make sure the following software is installed:
 - Java JDK 17
@@ -29,7 +31,7 @@ Before running the project, make sure the following software is installed:
 - Google Chrome browser
 - Maven
 - TestNG plugin for Eclipse
-Execution Steps
+Execution Steps:
 1. Clone or download the GitHub repository.
 2. Open Eclipse IDE.
 3. Select File → Import.
@@ -44,6 +46,7 @@ Execution Steps
 12. Check the TestNG execution results after completion.
 
 5. Testing Approach:
+   
 The project follows a structured functional automation testing approach:
 1. Identify application modules.
 2. Prepare test scenarios.
@@ -54,6 +57,7 @@ The project follows a structured functional automation testing approach:
 7. Prepare test execution and bug reports.
 
 6.project structure:
+
 SauceDemoAutomation/
 │
 ├── src/
@@ -78,6 +82,7 @@ SauceDemoAutomation/
 └── README.md
 
 7.Author:
+
 Project Name: SauceDemo Automation Testing
 
 Project Type: Web Application Automation Testing
@@ -87,5 +92,7 @@ Testing Type: Functional Testing
 Automation Framework: Selenium WebDriver with TestNG
 
 Build Tool: Maven
+
+created By: Aryan Patil
 
 Thank you for visiting my project repository!
