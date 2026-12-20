@@ -93,6 +93,6 @@ Automation Framework: Selenium WebDriver with TestNG
 
 Build Tool: Maven
 
-created By: Aryan Patil
+Created By: Aryan Patil
 
 Thank you for visiting my project repository!
