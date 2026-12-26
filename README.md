@@ -6,12 +6,21 @@
  This project covers functional testing of different application modules, including Login, Home Page, Product, Cart, Checkout and Logout.
  The project follows a modular automation testing approach with reusable code, organized test classes and automated test execution using  TestNG.
 
-2. Application Under Test:
+2. Technology Stack Used
+
+- Java
+- Selenium WebDriver
+- TestNG
+- Maven
+- Eclipse IDE
+- Google Chrome
+  
+3. Application Under Test:
 
  Application Name: SauceDemo
  Website URL: https://www.saucedemo.com/
 
-3. Testing Approach:
+4. Testing Approach:
    
 The project follows a structured functional automation testing approach:
 1. Identify application modules.
@@ -22,7 +31,7 @@ The project follows a structured functional automation testing approach:
 6. Record defects when identified.
 7. Prepare test execution and bug reports.
 
-4.project structure:
+5.project structure:
 
 SauceDemoAutomation/
 │
@@ -47,7 +56,7 @@ SauceDemoAutomation/
 ├── pom.xml
 └── README.md
 
-5.Author:
+6.Author:
 
 Project Name: SauceDemo Automation Testing
 
